@@ -1,0 +1,17 @@
+{
+  "name": "cross",
+  "version": "1.0.0",
+  "main": "js_data_abstraction_store_exercise.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {},
+  "description": ""
+}
